@@ -107,10 +107,3 @@ Ex4/
 ├── README.md
 └── test_save_load.txt / test_sheet.txt
 ```
-
----
-
-## Submission  
-- **Student ID**: 208748368  
-- **Repository**: [https://github.com/Orelsalem21/Ex4.git](https://github.com/Orelsalem21/Ex4.git)
-
